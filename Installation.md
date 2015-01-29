@@ -11,10 +11,10 @@ $ brew install postgresql
 Follow some instruction how to install Postgres via brew [like that](http://www.moncefbelyamani.com/how-to-install-postgresql-on-a-mac-with-homebrew-and-lunchy/).
 
 ##### Windows
-2. Download [the installer](http://www.postgresql.org/download/windows/)
+Download [the installer](http://www.postgresql.org/download/windows/)
 
 ### Restore Labruska DB schema
-3. Create a database named labruska with UTF-8 encoding.
+Create a database named labruska with UTF-8 encoding.
 
 ```sh
 $ createdb -Opostgres -Eutf8 labruska
