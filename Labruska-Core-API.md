@@ -27,7 +27,8 @@ stores.getById 1, (err, store)->
 
 #SET methods
 
-# Update store. Domains, name or settings can be updated. Missing fields are not updated.
+# Update store. Domains, name or settings can be updated.
+# Missing fields are not updated.
 stores.update {
          store_id: 1
          name: "New store name"
