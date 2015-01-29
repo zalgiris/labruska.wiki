@@ -16,21 +16,21 @@ stores.getByDomain "mystore.com", (err, store)->
 
 stores.getById 1, (err, store)->
   console.log "store object: #{JSON.stringify(store)}"
-
 ```
 
 ### Update methods
 Universal method is used. Fields you are passing are updated, other fields remain unchanged.
 
 ```coffee
-# Update store. Domains, name or settings can be updated.
-# Missing fields are ignored.
-stores.update {
-         store_id: 1
-         name: "New store name"
-         settings: {address: "New store address"}
-       }, (err, store)->
-  console.log "updated store object: #{JSON.stringify(store)}"
+opts =
+  store_id: 1
+  name: "New store name"
+  settings: 
+      address: "New store address"
+      payment: "Mastercard"
+  
+stores.update opts, (err, store)->
+  console.log "Updated store object: #{JSON.stringify(store)}"
 ```
 
 ### Removing store
