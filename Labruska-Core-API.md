@@ -36,6 +36,10 @@ stores.update {
        }, (err, store)->
   console.log "updated store object: #{JSON.stringify(store)}"
 
+# Store activation or deactivation
+stores.activate store_id, (err, store)->
+stores.deactivate store_id, (err, store)->
+
 ```
 
 
