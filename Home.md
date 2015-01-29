@@ -45,8 +45,9 @@ api.products.createOrUpdate opts, (err, savedProd)->
    console.log savedProd
 ```
 See full API:
-[Stores API](https://github.com/onikonychev/labruska/wiki/Stores-API)
-[Products API](https://github.com/onikonychev/labruska/wiki/Products-API)
-[Orders API](https://github.com/onikonychev/labruska/wiki/Orders-API)
-[Routes API](https://github.com/onikonychev/labruska/wiki/Routes-API)
+
+- [Stores API](https://github.com/onikonychev/labruska/wiki/Stores-API)
+- [Products API](https://github.com/onikonychev/labruska/wiki/Products-API)
+- [Orders API](https://github.com/onikonychev/labruska/wiki/Orders-API)
+- [Routes API](https://github.com/onikonychev/labruska/wiki/Routes-API)
 
