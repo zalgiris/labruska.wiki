@@ -9,4 +9,14 @@ Each store is identified by one primary domain and multiple optional ones. Store
 
 ![Store](https://lh6.googleusercontent.com/W7Ebftb4aJTKHj4dRHzeAI0xumgZ9a5lOFN6fed3d0ztoYzFrsdApkYcwkjo_-TJ2Ewq7gRenRM=w1814-h1078)
 
+## Methods
+
+```coffee
+api = require 'labruska-core'
+
+api.stores.getIdByDomain "mystore.com", (err, store_id)->
+ console.log "Store Id is: #{store_id}"
+```
+
+
 
