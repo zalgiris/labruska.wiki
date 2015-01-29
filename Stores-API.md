@@ -33,9 +33,8 @@ stores.update {
   console.log "updated store object: #{JSON.stringify(store)}"
 ```
 
-#### Removing store
+### Removing store
 ```coffee
 stores.deactivate store_id, (err, store)->
-# Put store back
 stores.activate store_id, (err, store)->
 ```
