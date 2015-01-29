@@ -11,7 +11,7 @@ opts =
    store_id: 1
    attrs:
       type:     "tablet"
-      brand:   ["Apple", "Samsung"]
+      brand:    ["Apple", "Samsung"]
       platform: "ios"
   page: 1
   perpage: 50
