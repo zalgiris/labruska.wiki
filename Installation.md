@@ -13,13 +13,6 @@ Follow some instruction how to install Postgres via brew [like that](http://www.
 ##### Windows
 2. Download [the installer](http://www.postgresql.org/download/windows/)
 
-### Download the code
-Preferred directory `/var/www/labruska`, but choose any you like.
-
-```sh
-$ git clone git@github.com:onikonychev/labruska.git
-```
-
 ### Restore Labruska DB schema
 3. Create a database named labruska with UTF-8 encoding.
 
@@ -27,8 +20,8 @@ $ git clone git@github.com:onikonychev/labruska.git
 $ createdb -Opostgres -Eutf8 labruska
 ```
 
-Restore the empty labruska schema.
+Restore the empty labruska schema. Schema SQL file can be found at: https://github.com/onikonychev/labruska/db/labruska_schema.sql
 ```sh
-$ psql -d labruska -f ./labruska/db/labruska_schema.sql
+$ psql -d labruska -f labruska_schema.sql
 ```
 
