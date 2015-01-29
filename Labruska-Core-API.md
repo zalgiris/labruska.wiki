@@ -26,9 +26,11 @@ stores.getById 1, (err, store)->
   console.log "store object: #{JSON.stringify(store)}"
 
 #SET methods
+
+# Update store. Domains, name or settings can be updated. Missing fields are not updated.
 stores.update {
          store_id: 1
-         name: "This is a new name"
+         name: "New store name"
          settings: {address: "New store address"}
        }, (err, store)->
   console.log "updated store object: #{JSON.stringify(store)}"
