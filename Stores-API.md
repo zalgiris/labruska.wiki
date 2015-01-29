@@ -20,7 +20,7 @@ stores.getById 1, (err, store)->
 ```
 
 ### Update methods
-Universal method is used. Fields you are passing are updated, other fields remain unchanged
+Universal method is used. Fields you are passing are updated, other fields remain unchanged.
 
 ```coffee
 # Update store. Domains, name or settings can be updated.
