@@ -1,4 +1,4 @@
-### Just a backend, you create a webserver yourself
+### Just a backend, web server is up to you
 Labruska API is a Node.js/Postgres based API for a light or enterprise e-stores. You are free to host your e-store on Express.js or any other node.js web server or plug it in to your existing website.
 
 **It requires Postgres.** Labruska e-store uses its own postgresql db. You are free to add any tables you need for your website or just keep two databases: your own and labruska.
