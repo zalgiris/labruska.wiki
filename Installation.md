@@ -28,5 +28,17 @@ $ psql -d labruska -f labruska_schema.sql
 ### Install NPM module
 Install labruska or just include it into your `package.json`
 ```sh
-$ npm install labruska
+$ npm install -g labruska
 ```
+
+### Initialize your e-store
+After installing NPM module labruska you'll have `labruska` command. Execute the command and follow the instructions. Don't forget to add your domain to /etc/hosts
+```sh
+$ labruska initstore
+Store domain [labruska.local]:
+Store name [My first store]:
+Congratulations! Your store is ready!
+```
+
+### That's it!
+Now your website can have a power of Labruska e-store.
