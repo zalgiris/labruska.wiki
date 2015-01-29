@@ -9,6 +9,7 @@ api = require 'labruska-core'
 stores = api.stores
 
 #GET methods
+
 stores.getIdByDomain "mystore.com", (err, store_id)->
   console.log "store_id: #{store_id}"
 
