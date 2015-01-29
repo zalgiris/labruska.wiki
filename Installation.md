@@ -13,7 +13,7 @@ Follow some instruction how to install Postgres via brew [like that](http://www.
 ##### Windows
 Download [the installer](http://www.postgresql.org/download/windows/)
 
-### Restore Labruska DB schema
+### Restore labruska db schema
 Create a database named labruska with UTF-8 encoding.
 
 ```sh
