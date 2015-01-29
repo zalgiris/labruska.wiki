@@ -32,7 +32,7 @@ $ npm install -g labruska
 ```
 
 ### Initialize your e-store
-After installing NPM module labruska you'll have `labruska` command. Execute the command and follow the instructions. Don't forget to add your domain to /etc/hosts
+After installing NPM module you'll have `labruska` command. Execute the command and follow the instructions. Don't forget to add your domain to /etc/hosts
 ```sh
 $ labruska initstore
 Store domain [labruska.local]:
