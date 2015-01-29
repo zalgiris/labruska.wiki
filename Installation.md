@@ -25,3 +25,8 @@ Restore the empty labruska schema. Schema SQL file can be found at: https://gith
 $ psql -d labruska -f labruska_schema.sql
 ```
 
+### Install NPM module
+Install labruska or just include it into your `package.json`
+```sh
+$ npm install labruska
+```
