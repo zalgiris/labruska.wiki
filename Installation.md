@@ -1,4 +1,4 @@
-### 1. Install Postgres
+### Install Postgres
 
 ##### Ubuntu
 ```sh
