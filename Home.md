@@ -2,7 +2,8 @@
 Labruska API is a powerful Node.js/Postgresql based engine for enterprise e-commerce. Labruska allows you to host multiple e-stores on the same server with a single database.
 Multi-tenancy is organized with shared-schema mode. Each table has a **store_id** field.
 
-You are free to host your e-store on any Node.js web server or plug it to your existing website.
+##### Plug it in to your website
+You are free to host your e-store on any Node.js web server or plug it in to your existing website.
 
 ### Usage examples
 
