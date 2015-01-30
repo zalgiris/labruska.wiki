@@ -87,7 +87,7 @@ stores.getBySKU "apl0192", (err, product)->
   console.log product
 
 # Multiple products by SKU
-stores.getBySKUs ["apl0192", "apl0195", "apl0196], (err, products)->
+stores.getBySKUs ["apl0192", "apl0195"], (err, products)->
   console.log products
 ```
 ### Save or update
