@@ -1,6 +1,19 @@
-Each store is identified by one primary domain and multiple optional ones. Store settings such as addresses, payment/shipping is stored in the `settings` field.
+### JSON attributes 
+
+Along with regular fields like `name` and `price` Product table has a json field `attrs` which is a free-form store of any data. So, you can create a product with attibutes like `width`, `height` or `color` without any additional definitions.
+
+#### Attributes are searchable
+
+All product attributes are searchable by default. Once you create a product with attribute `color` you can filter products by it. See methods below.
 
 ![Product](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/products.png)
+
+### Where is product category and brand?
+
+Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. They will be searchable as other attrs.
+
+**Where to store categories tree and brands list**? Use all-purpose table [Lookup](https://github.com/onikonychev/labruska/wiki/Lookups-API)
+
 
 ### Get methods
 
