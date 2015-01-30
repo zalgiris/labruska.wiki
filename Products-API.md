@@ -8,7 +8,7 @@ All product attributes are searchable. Once you create a product with attribute 
 
 ![Product](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/products.png)
 
-### Where is product category and brand?
+### What about product category and brand?
 
 Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. Use this way for marking products as featured, new arrivals etc. Remember: all attributes are searchable by default.
 
