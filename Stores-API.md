@@ -1,3 +1,5 @@
+### Domains 
+
 Each store is identified by one primary domain and multiple optional ones. Store settings such as addresses, payment/shipping is stored in the `settings` field.
 
 ![Stores](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/stores.png)
