@@ -10,7 +10,7 @@ Labruska API is a Node.js/Postgres based Json API for a light or enterprise e-st
 2. Work with carts and orders.
 3. Set custom URL for any page.
 4. Write or use existing plugins for shipping, payment, blogging and whatever you need.
-5. Create multiple stores on one server with one DB. Multi-tenancy uses shared-schema mode.
+5. Create multiple stores on one server with one DB. Multi-tenancy is realized in shared-schema mode.
 
 ### Usage examples
 
