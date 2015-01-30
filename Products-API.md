@@ -75,19 +75,19 @@ Output:
 
 ```coffee
 # Single product by Id
-stores.getById 1, (err, product)->
+products.getById 1, (err, product)->
   console.log product
 
 # Multiple products by Id
-stores.getByIds [1, 3, 5], (err, products)->
+products.getByIds [1, 3, 5], (err, products)->
   console.log products
 
 # Single product by SKU
-stores.getBySKU "apl0192", (err, product)->
+products.getBySKU "apl0192", (err, product)->
   console.log product
 
 # Multiple products by SKU
-stores.getBySKUs ["apl0192", "apl0195"], (err, products)->
+products.getBySKUs ["apl0192", "apl0195"], (err, products)->
   console.log products
 ```
 ### Save or update
@@ -115,8 +115,30 @@ products.save product, (err, savedProd)->
    console.log savedProd
 ```
 
-### Removing store
+### Delete and hide/show products
+
 ```coffee
-stores.deactivate store_id, (err, store)->
-stores.activate store_id, (err, store)->
+# Delete single product
+products.delete 1, (err, prodId)->
+  console.log "Deleted product: #{prodId}"
+
+# Delete multiple products
+products.delete [1, 3, 5], (err, prodIds)->
+  console.log "Deleted products: #{prodIds.join(",")}"
+
+# Hide single product
+products.hide 1, (err, prodId)->
+  console.log "Hidden product: #{prodId}"
+
+# Hide multiple products
+products.hide [1, 3, 5], (err, prodIds)->
+  console.log "Hidden products: #{prodIds.join(",")}"
+
+# Show single product
+products.show 1, (err, prodId)->
+  console.log "Shown product: #{prodId}"
+
+# Show multiple products
+products.show [1, 3, 5], (err, prodIds)->
+  console.log "Shown products: #{prodIds.join(",")}"
 ```
