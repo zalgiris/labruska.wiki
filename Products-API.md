@@ -10,12 +10,12 @@ All product attributes are searchable by default. Once you create a product with
 
 ### Where is product category and brand?
 
-Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. They will be searchable as other attrs.
+Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. Use this way for mark products as featured, newly arrived etc. Remember: all attributes are searchable by default.
 
 **Where to store categories tree and brands list**? Use multi-purpose [Lookup&nbsp;API](https://github.com/onikonychev/labruska/wiki/Lookups-API).
 
 
-### Get methods
+### Product list with filtering
 
 ```coffee
 api = require 'labruska'
@@ -25,7 +25,7 @@ STORE_ID = 1 # See Stores API
 
 query = 
   store_id: STORE_ID
-  attr:
+  attrs:
     category: "Tablets"
     brand: ["Apple", "Samsung"]
     "3g" : true
@@ -34,14 +34,10 @@ query =
   page: 1
   perpage: 50
 
+# Universal products list method
 products.list query, (err, store_id)->
   console.log "store_id: #{store_id}"
 
-stores.getByDomain "mystore.com", (err, store)->
-  console.log "store object: #{JSON.stringify(store)}"
-
-stores.getById 1, (err, store)->
-  console.log "store object: #{JSON.stringify(store)}"
 ```
 
 ### Update methods
