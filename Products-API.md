@@ -72,15 +72,23 @@ Universal method `save` is used. If you pass `product_id` or `sku` which already
 If you want to update just one product field (e.g. price), just don't send other fields and they will not be changed.
 
 ```coffee
-opts =
-  store_id: 1
-  name: "New store name"
-  settings: 
-      address: "New store address"
-      payment: "Mastercard"
-  
-stores.update opts, (err, store)->
-  console.log "Updated store object: #{JSON.stringify(store)}"
+product = 
+   store_id: 1
+   sku: "ph87-13"
+   name: "iPhone 6 16 GB"
+   attrs:
+      type:     "smartphone"
+      brand:    "Apple"
+      os: "ios"
+      screen:   "750x1334"
+  images: ["http://apple.com/iphone6.jpg",
+           "http://apple.com/iphone6_back.jpg"]
+  price: 820
+  price_a: 840 # before discount
+  base_price: 750 # supplier's price
+
+api.products.createOrUpdate product, (err, savedProd)->
+   console.log savedProd
 ```
 
 ### Removing store
