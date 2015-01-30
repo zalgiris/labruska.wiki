@@ -69,7 +69,7 @@ Output:
 ### Save or update
 Universal method `save` is used. If you pass `product_id` or `sku` which already exists - product will be updated, otherwise - new product will be created.
 
-If you want to update a specific product field, just don't send other fields and they will not be changed.
+If you want to update just one product field (e.g. price), just don't send other fields and they will not be changed.
 
 ```coffee
 opts =
