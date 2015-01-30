@@ -71,6 +71,25 @@ Output:
 }
 ```
 
+### Get By Id and SKU
+
+```coffee
+# Single product by Id
+stores.getById 1, (err, product)->
+  console.log product
+
+# Multiple products by Id
+stores.getByIds [1, 3, 5], (err, products)->
+  console.log products
+
+# Single product by SKU
+stores.getBySKU "apl0192", (err, product)->
+  console.log product
+
+# Multiple products by SKU
+stores.getBySKUs ["apl0192", "apl0195", "apl0196], (err, products)->
+  console.log products
+```
 ### Save or update
 Universal method `save` is used. If you pass `product_id` or `sku` which already exists - product will be updated, otherwise - new product will be created.
 
