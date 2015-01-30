@@ -143,4 +143,4 @@ products.show [1, 3, 5], (err, prodIds)->
   console.log "Shown products: #{prodIds.join(",")}"
 ```
 
-Next: see how to work with [Product Images](https://github.com/onikonychev/labruska/wiki/Product-Images-API)
+Next: see how to work with [Product Images API](https://github.com/onikonychev/labruska/wiki/Product-Images-API)
