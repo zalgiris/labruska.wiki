@@ -1,6 +1,6 @@
 Each store is identified by one primary domain and multiple optional ones. Store settings such as addresses, payment/shipping is stored in the `settings` field.
 
-![Store](https://lh6.googleusercontent.com/W7Ebftb4aJTKHj4dRHzeAI0xumgZ9a5lOFN6fed3d0ztoYzFrsdApkYcwkjo_-TJ2Ewq7gRenRM=w1814-h1078)
+![Stores](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/stores.png)
 
 ### Get methods
 
