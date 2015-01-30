@@ -87,7 +87,7 @@ product =
       os: "ios"
       screen:   "750x1334"
   images: ["http://apple.com/iphone6.jpg",
-           "http://apple.com/iphone6_back.jpg"]
+           "http://apple.com/iphone6_back.jpg"],
   price: 820
   price_a: 840 # before discount
   base_price: 750 # supplier's price
