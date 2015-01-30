@@ -19,9 +19,22 @@ Store everything in `attrs`. Just save your product 2 more attributes: `category
 
 ```coffee
 api = require 'labruska'
-stores = api.stores
+products = api.products
 
-stores.getIdByDomain "mystore.com", (err, store_id)->
+STORE_ID = 1 # See Stores API
+
+query = 
+  store_id: STORE_ID
+  attr:
+    category: "Tablets"
+    brand: ["Apple", "Samsung"]
+    "3g" : true
+    color: ["White", "Silver"]
+  price: {min: 300, max: 500}
+  page: 1
+  perpage: 50
+
+products.list query, (err, store_id)->
   console.log "store_id: #{store_id}"
 
 stores.getByDomain "mystore.com", (err, store)->
