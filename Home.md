@@ -1,7 +1,16 @@
-### Just a backend, web server is up to you
-Labruska API is a Node.js/Postgres based API for a light or enterprise e-stores. You are free to host your e-store on Express.js or any other node.js web server or plug it in to your existing website.
+### Just a backend, frontend is up to you
+
+Labruska API is a Node.js/Postgres based Json API for a light or enterprise e-stores. You are free to host your e-store on Express.js or any other Node.js web server or plug it to your existing website.
 
 **It requires Postgres.** Labruska e-store uses its own postgresql db. You are free to add any tables you need for your website or just keep two databases: your own and labruska.
+
+### What can you do with Labruska?
+
+1. Create and search products with any types of attributes.
+2. Work with carts and orders.
+3. Set custom URL for any page.
+4. Write or use existing plugins for shipping, payment, blogging and whatever you need.
+5. Create multiple stores on one server with one DB. Multi-tenancy uses shared-schema mode.
 
 ### Usage examples
 
@@ -10,7 +19,7 @@ Labruska API is a Node.js/Postgres based API for a light or enterprise e-stores.
 ```coffee
 api = require 'labruska'
 
-opts = 
+query = 
    store_id: 1
    attrs:
       type:     "tablet"
@@ -19,14 +28,14 @@ opts =
   page: 1
   perpage: 50
       
-api.products.list opts, (err, products)->
+api.products.list query, (err, products)->
    console.log products
 ```
 
 ##### Create product
 
 ```coffee
-opts = 
+product = 
    store_id: 1
    sku: "ph87-13"
    name: "iPhone 6 16 GB"
@@ -41,9 +50,10 @@ opts =
   price_a: 840 # before discount
   base_price: 750 # supplier's price
 
-api.products.createOrUpdate opts, (err, savedProd)->
+api.products.createOrUpdate product, (err, savedProd)->
    console.log savedProd
 ```
+
 See full API:
 
 - [Stores API](https://github.com/onikonychev/labruska/wiki/Stores-API)
