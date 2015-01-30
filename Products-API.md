@@ -4,7 +4,7 @@ Along with regular fields like `name` and `price` Product table has a json field
 
 #### Attributes are searchable by default
 
-All product attributes are searchable by default. Once you create a product with attribute `color` you can filter products by it. See methods below.
+All product attributes are searchable. Once you create a product with attribute `color` you can filter products by it. See methods below.
 
 ![Product](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/products.png)
 
