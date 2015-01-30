@@ -59,7 +59,12 @@ Output:
             "os": "iOS 8"
          },
          "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}]
-            
+         "price": 800,
+         "price_a": 850,
+         "base_price": 790,
+         "cur": "USD",
+         "rank": 1,
+         "is_hidden": false
       }
       ...
    ]
