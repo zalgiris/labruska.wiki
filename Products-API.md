@@ -2,7 +2,7 @@
 
 Along with regular fields like `name` and `price` Product table has a json field `attrs` which is a free-form store of any data. So, you can create a product with attibutes like `width`, `height` or `color` without any additional definitions.
 
-#### Attributes are searchable
+#### Attributes are searchable by default
 
 All product attributes are searchable by default. Once you create a product with attribute `color` you can filter products by it. See methods below.
 
