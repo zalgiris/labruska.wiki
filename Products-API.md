@@ -12,7 +12,7 @@ All product attributes are searchable by default. Once you create a product with
 
 Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. They will be searchable as other attrs.
 
-**Where to store categories tree and brands list**? Use all-purpose table [Lookup](https://github.com/onikonychev/labruska/wiki/Lookups-API).
+**Where to store categories tree and brands list**? Use multi-purpose [Lookup API](https://github.com/onikonychev/labruska/wiki/Lookups-API).
 
 
 ### Get methods
