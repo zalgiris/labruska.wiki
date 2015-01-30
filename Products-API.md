@@ -35,8 +35,8 @@ query =
   perpage: 50
 
 # Universal products list method
-products.list query, (err, store_id)->
-  console.log "store_id: #{store_id}"
+products.list query, (err, prodList)->
+  console.log JSON.stringify(prodList)
 
 ```
 
