@@ -67,7 +67,7 @@ Output:
 ```
 
 ### Save or update
-Universal method `save` is used. If you pass `product_id` or `sku` which already exists -- product will be updated, otherwise - new product will be created.
+Universal method `save` is used. If you pass `product_id` or `sku` which already exists - product will be updated, otherwise - new product will be created.
 
 If you want to update a specific product field, just don't send other fields and they will not be changed.
 
