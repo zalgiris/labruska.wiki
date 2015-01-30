@@ -26,18 +26,44 @@ STORE_ID = 1 # See Stores API
 query = 
   store_id: STORE_ID
   attrs:
-    category: "Tablets"
-    brand: ["Apple", "Samsung"]
-    "3g" : true
-    color: ["White", "Silver"]
+     category: "Tablets"
+     brand: ["Apple", "Samsung"]
+     "3g" : true
+     color: ["White", "Silver"]
   price: {min: 300, max: 500}
   page: 1
-  perpage: 50
+  perpage: 20
+  sortby: "brand asc, price desc"
+
 
 # Universal products list method
 products.list query, (err, prodList)->
   console.log JSON.stringify(prodList)
-
+```
+Output:
+```json
+{
+   "total": 192,
+   "products": [
+      {
+         "id": 10,
+         "store_id": 1,
+         "sku": "apl-ipd3-16",
+         "name": "Apple iPad Air 2 16GB 3G",
+         "attrs": {
+            "category": "Tablets",
+            "brand": "Apple",
+            "3g" : true,
+            "color": "Silver",
+            "resolution": "2048x1536",
+            "os": "iOS 8"
+         },
+         "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}]
+            
+      }
+      ...
+   ]
+}
 ```
 
 ### Update methods
