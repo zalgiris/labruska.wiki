@@ -66,8 +66,10 @@ Output:
 }
 ```
 
-### Update methods
-Universal method is used. Fields you are passing are updated, other fields remain unchanged.
+### Save or update
+Universal method `save` is used. If you pass `product_id` or `sku` which already exists -- product will be updated, otherwise - new product will be created.
+
+If you want to update a specific product field, just don't send other fields and they will not be changed.
 
 ```coffee
 opts =
