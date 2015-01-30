@@ -92,7 +92,7 @@ product =
   price_a: 840 # before discount
   base_price: 750 # supplier's price
 
-api.products.createOrUpdate product, (err, savedProd)->
+products.createOrUpdate product, (err, savedProd)->
    console.log savedProd
 ```
 
