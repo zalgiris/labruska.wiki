@@ -5,7 +5,7 @@ Each store is identified by one primary domain and multiple optional ones. Store
 ### Get methods
 
 ```coffee
-api = require 'labruska-core'
+api = require 'labruska'
 stores = api.stores
 
 stores.getIdByDomain "mystore.com", (err, store_id)->
