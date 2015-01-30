@@ -10,7 +10,7 @@ All product attributes are searchable by default. Once you create a product with
 
 ### Where is product category and brand?
 
-Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. Use this way for mark products as featured, newly arrived etc. Remember: all attributes are searchable by default.
+Store everything in `attrs`. Just save your product 2 more attributes: `category` and `brand`. Use this way for marking products as featured, new arrivals etc. Remember: all attributes are searchable by default.
 
 **Where to store categories tree and brands list**? Use multi-purpose [Lookup&nbsp;API](https://github.com/onikonychev/labruska/wiki/Lookups-API).
 
