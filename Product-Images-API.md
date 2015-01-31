@@ -49,7 +49,7 @@ Map folder `/opt/labruska/images/` on your server to `/prod-img` and use image s
 
 
 ### Manipulating product images
-#### Image loading from public URL
+#### Set image from public URL
 
 The simplest way for setting product images is supplying the list of image URLs on product creation or updating. Use dropbox, google drive or whatever to host them. Images will be copied to the server folder.
 
@@ -64,7 +64,7 @@ products.save product, (err, savedProd)->
    console.log savedProd
 ```
 
-#### Images from local folder
+#### Set image from local folder
 
 Sure, you can set product images from the local folder as well. It means that your store's admin panel may have a File Upload control which saves image to the temp folder and then you set it to the product. In this case image will be copied to store images folder, thumbnails are created and you can remove it from your temp folder after that.
 
