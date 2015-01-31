@@ -102,8 +102,7 @@ opts =
    order: [
       "/e5/ipad3.jpg"
       "/d4/ipad1.jpg"
-      "/e5/ipad2.jpg"
-   ]
+      "/e5/ipad2.jpg"]
 
 products.reorderImages opts, (err, savedProd)->
    console.log savedProd
