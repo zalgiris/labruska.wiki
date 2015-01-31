@@ -17,7 +17,7 @@ Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb
 
 ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/crop-and-non-crop.png)
 
-### Image loading from URL
+### Image loading from public URL
 
 The simplest way for setting product images is supplying the list of current image URLs on product creation. Use dropbox, google drive or whatever to host them. Images will be copied to the server folder.
 ```coffee
