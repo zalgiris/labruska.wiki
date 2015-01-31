@@ -1,13 +1,14 @@
 ### Auto-resize on product creation
 
 Once you create a product and supply images field, the system automatically creates 10 thumbnails of the following sizes:
-- 50x50   | 50x50-crop
-- 100x100 | 100x100-crop
-- 200x200 | 200x200-crop
-- 250x250 | 250x250-crop
-- 400x400 | 400x400-crop
-- 600x600
-- 1000x1000
+
+      50x50   | 50x50-crop
+      100x100 | 100x100-crop
+      200x200 | 200x200-crop
+      250x250 | 250x250-crop
+      400x400 | 400x400-crop
+      600x600
+      1000x1000
 
 The set of thumbs is configurable (see [system config](#)). The folder where images are stored is configured there as well, you set it on store creation step (see [Installation](https://github.com/onikonychev/labruska/wiki/Installation)) and by default it's `/opt/labruska/images`.
 
@@ -16,6 +17,28 @@ The set of thumbs is configurable (see [system config](#)). The folder where ima
 Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb size.
 
 ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/crop-and-non-crop.png)
+
+### Using image thumbnails on the page
+
+In the product object images are stored as a list of objects like that:
+```json
+"images": [{"src": "/e5/ipad1.jpg", "w": 800, "h": 600},
+           {"src": "/e5/ipad2.jpg", "w": 500, "h": 700}]
+```
+Value of `src` here is a path from the thumbnail subfolder. If you list your images folder you will see this:
+
+```sh
+$ ls /opt/labruska/images
+50x50      50x50-crop      100x100      100x100-crop
+200x200    200x200-crop    250x250      250x250-crop
+400x400    400x400-crop    600x600      1000x1000
+orig
+```
+Each thumb folder has an identical list of files in it, so the thumbs paths will be like that:
+```
+/opt/labruska/images/100x100/e5/ipad1.jpg
+/opt/labruska/images/400x400-crop/e5/ipad1.jpg
+```
 
 ### Image loading from public URL
 
@@ -47,4 +70,5 @@ opts =
 products.addImagesLocal opts, (err, savedProd)->
    console.log savedProd
 ```
+
 
