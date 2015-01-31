@@ -105,6 +105,6 @@ opts =
       "/e5/ipad2.jpg"
    ]
 
-products.reorderImages {product_id: 1, order:}, (err, savedProd)->
+products.reorderImages opts, (err, savedProd)->
    console.log savedProd
 ```
