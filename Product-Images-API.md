@@ -18,7 +18,7 @@ Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb
 
 ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/crop-and-non-crop.png)
 
-### Using image thumbnails on the page
+### Using thumbnails on the page
 
 In the product object images are stored as a list of objects like that:
 ```json
