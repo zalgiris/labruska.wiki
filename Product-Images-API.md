@@ -20,6 +20,7 @@ Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb
 ### Image loading from public URL
 
 The simplest way for setting product images is supplying the list of image URLs on product creation or updating. Use dropbox, google drive or whatever to host them. Images will be copied to the server folder.
+
 ```coffee
 product = 
    ...
@@ -30,3 +31,20 @@ product =
 products.save product, (err, savedProd)->
    console.log savedProd
 ```
+
+### Images from local folder
+
+Sure, you can set product images from the local folder as well. It means that your store's admin panel may have a File Upload control which saves image to the temp folder and then you set it to the product. In this case image will be copied to store images folder, thumbnails are created and you can remove it from your temp folder after that.
+
+```coffee
+
+opts =
+   product_id: 1
+   images: ["/var/temp/images/iphone1.jpg",
+            "/var/temp/images/iphone2.jpg"]
+
+# Adds one or multiple images to the product
+products.addImagesLocal opts, (err, savedProd)->
+   console.log savedProd
+```
+
