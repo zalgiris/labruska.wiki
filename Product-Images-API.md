@@ -9,4 +9,4 @@ Once you create a product and supply images field, the system automatically crea
 - 600x600
 - 1000x1000
 
-The set of thumbs is configurable (see [system config](#)). The folder where images are stored is configured there as well, you set it on store init (see [Installation](https://github.com/onikonychev/labruska/wiki/Installation)) and by default it's `/opt/labruska/images`.
+The set of thumbs is configurable (see [system config](#)). The folder where images are stored is configured there as well, you set it on store creation step (see [Installation](https://github.com/onikonychev/labruska/wiki/Installation)) and by default it's `/opt/labruska/images`.
