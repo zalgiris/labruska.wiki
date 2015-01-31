@@ -1,4 +1,4 @@
-### Auto-resize on loading
+### Auto-resize on product creation
 
 Once you create a product and supply images field, the system automatically creates 10 thumbnails of the following sizes:
 - 50x50   | 50x50-crop
