@@ -34,11 +34,21 @@ $ ls /opt/labruska/images
 400x400    400x400-crop    600x600      1000x1000
 orig
 ```
-Each thumb folder has an identical list of files in it, so the thumbs paths will be like that:
+Each thumb folder has an identical list of files, so the thumbs paths will be like that:
 ```
-/opt/labruska/images/100x100/e5/ipad1.jpg
-/opt/labruska/images/400x400-crop/e5/ipad1.jpg
+/opt/labruska/images/50x50/e5/ipad1.jpg
+/opt/labruska/images/100x100-crop/e5/ipad1.jpg
 ```
+
+Map local folder `/opt/labruska/images/` on your server to something like `/prod-img` and use image srcs:
+
+| Thumb  | Html  |
+|---|---|
+|   | `<img src="/prod-img/50x50-crop/e5/ipad1.jpg" />`  |
+|   | `<img src="/prod-img/1000x1000-crop/e5/ipad1.jpg" />`  |
+
+
+
 
 ### Image loading from public URL
 
@@ -70,5 +80,4 @@ opts =
 products.addImagesLocal opts, (err, savedProd)->
    console.log savedProd
 ```
-
 
