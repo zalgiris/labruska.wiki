@@ -48,6 +48,7 @@ Map folder `/opt/labruska/images/` on your server to `/prod-img` and use image s
 | ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/thumb-100x100.jpg)  | `<img src="/prod-img/100x100/e5/ipad1.jpg" />`  |
 
 
+
 ### Manipulating product images
 #### Set image from public URL
 
