@@ -70,6 +70,7 @@ Output:
    ]
 }
 ```
+In the request above you might think that product returns full-size image. That's not true. See how to work with [Product&nbsp;Images&nbsp;API](https://github.com/onikonychev/labruska/wiki/Product-Images-API).
 
 ### Get By Id and SKU
 
