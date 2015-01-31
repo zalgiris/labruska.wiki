@@ -22,7 +22,7 @@ Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb
 The simplest way for setting product images is supplying the list of image URLs on product creation or updating. Use dropbox, google drive or whatever to host them. Images will be copied to the server folder.
 ```coffee
 product = 
-   store_id: 1
+   ...
    name: "iPhone 6 16 GB"
    images: ["http://apple.com/iphone6.jpg",
             "http://apple.com/iphone6_back.jpg"]
