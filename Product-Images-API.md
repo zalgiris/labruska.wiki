@@ -16,3 +16,17 @@ The set of thumbs is configurable (see [system config](#)). The folder where ima
 Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb size.
 
 ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/crop-and-non-crop.png)
+
+### Image loading from URL
+
+The simplest way for setting product images is supplying the list of current image URLs on product creation. Use dropbox, google drive or whatever to host them. Images will be copied to the server folder.
+```coffee
+product = 
+   store_id: 1
+   name: "iPhone 6 16 GB"
+   images: ["http://apple.com/iphone6.jpg",
+            "http://apple.com/iphone6_back.jpg"]
+   ...
+products.save product, (err, savedProd)->
+   console.log savedProd
+```
