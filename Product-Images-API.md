@@ -44,10 +44,8 @@ Map local folder `/opt/labruska/images/` on your server to something like `/prod
 
 | Thumb  | Html  |
 |---|---|
-|   | `<img src="/prod-img/50x50-crop/e5/ipad1.jpg" />`  |
-|   | `<img src="/prod-img/1000x1000-crop/e5/ipad1.jpg" />`  |
-
-
+| ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/thumb-50x50.jpg)  | `<img src="/prod-img/50x50-crop/e5/ipad1.jpg" />`  |
+| ![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/thumb-100x100.jpg)  | `<img src="/prod-img/100x100/e5/ipad1.jpg" />`  |
 
 
 ### Image loading from public URL
