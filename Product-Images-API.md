@@ -40,7 +40,7 @@ Each thumb folder has an identical list of files, so the thumbs paths will be li
 /opt/labruska/images/100x100-crop/e5/ipad1.jpg
 ```
 
-Map local folder `/opt/labruska/images/` on your server to something like `/prod-img` and use image srcs:
+Map folder `/opt/labruska/images/` on your server to something like `/prod-img` and use image srcs:
 
 | Thumb  | Html  |
 |---|---|
