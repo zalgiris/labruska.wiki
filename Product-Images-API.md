@@ -10,3 +10,9 @@ Once you create a product and supply images field, the system automatically crea
 - 1000x1000
 
 The set of thumbs is configurable (see [system config](#)). The folder where images are stored is configured there as well, you set it on store creation step (see [Installation](https://github.com/onikonychev/labruska/wiki/Installation)) and by default it's `/opt/labruska/images`.
+
+### Crop and non-crop
+
+Thumbs with a suffix `-crop` are centrally cropped. Non-crops just fit the thumb size.
+
+![](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/crop-and-non-crop.png)
