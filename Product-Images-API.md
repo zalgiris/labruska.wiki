@@ -91,3 +91,20 @@ products.removeImage {product_id: 1, index: 0}, (err, savedProd)->
 products.removeAllImages {product_id: 1}, (err, savedProd)->
    console.log savedProd
 ```
+
+#### Reorder product images
+
+To set the new images order use src values array.
+
+```coffee
+opts =
+   product_id: 1,
+   order: [
+      "/e5/ipad3.jpg"
+      "/d4/ipad1.jpg"
+      "/e5/ipad2.jpg"
+   ]
+
+products.reorderImages {product_id: 1, order:}, (err, savedProd)->
+   console.log savedProd
+```
