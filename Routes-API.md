@@ -42,3 +42,21 @@ Why don't you map all your static pages in the routes as well? It'll allow you t
    "title"    : "About Us"
 }
 ```
+
+### Methods
+
+```coffee
+api = require 'labruska'
+routes = api.routes
+
+# Save or update route.
+route =
+   type: "PROD"
+   route: "/catalog/tablets/apple/ipad-mini-16gb-wifi",
+   product_id : 28
+   store_id: 1
+   
+routes.save route, (err, savedRoute)->
+   console.log savedRoute
+
+```
