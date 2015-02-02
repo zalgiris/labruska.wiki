@@ -13,7 +13,8 @@ This is a universal way to map your categories, brands or any other filters to t
 {
    "type"   : "PROD_LIST",
    "route"  : "/catalog/tablets/apple",
-   "filter" : {"brand": "apple", "category" : "tablets"}
+   "filter" : {"brand": "apple", "category" : "tablets"},
+   "title"  : "Apple tablets"
 }
 ```
 
@@ -35,8 +36,9 @@ Why don't you just map all your static pages in the routes as well? It can say y
 
 ```json
 {
-   "type"       : "PAGE",
-   "route"      : "/about",
-   "template"   : "templates/about.jade"
+   "type"     : "PAGE",
+   "route"    : "/about",
+   "template" : "templates/about.jade",
+   "title"    : "About us"
 }
 ```
