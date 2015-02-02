@@ -104,4 +104,5 @@ routes.deleteAll (err, routeIds)->
 ```
 
 ### Sample routing process
+Schema below shows a general process
 ![Routing](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/labruska-routes.png)
