@@ -7,12 +7,36 @@ Routing table can store 3 types of routes: PROD (linked to product id), PROD_LIS
 
 #### Routes for product categories
 
-This is a universal way to map your categories, brands or any other filters to the URL. 
+This is a universal way to map your categories, brands or any other filters to the URL.
 
 ```json
 {
    "type"   : "PROD_LIST",
-   "route"  : "/tablets/apple",
+   "route"  : "/catalog/tablets/apple",
    "filter" : {"brand": "apple", "category" : "tablets"}
+}
+```
+
+#### Routes for products
+
+To make your product URLs SEO friendly create a route for each product like that:
+
+```json
+{
+   "type"       : "PROD",
+   "route"      : "/catalog/tablets/apple/ipad-mini-16gb-wifi",
+   "product_id" : 28
+}
+```
+
+#### Routes for static pages
+
+Why don't you just map all your static pages in the routes as well? It can say your server which template to render.
+
+```json
+{
+   "type"       : "PAGE",
+   "route"      : "/about",
+   "template"   : "templates/about.jade"
 }
 ```
