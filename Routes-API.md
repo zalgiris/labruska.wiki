@@ -45,6 +45,8 @@ Why don't you map all your static pages in the routes as well? It'll allow you t
 
 ### Methods
 
+##### Save or update
+
 ```coffee
 api = require 'labruska'
 routes = api.routes
@@ -59,6 +61,11 @@ route =
 routes.save route, (err, savedRoute)->
    console.log savedRoute
 
+```
+
+##### Get methods
+
+```coffee
 # Get by URL
 routes.getByURL "/catalog/tablets/apple", (err, route)->
    console.log route
@@ -67,4 +74,31 @@ routes.getByURL "/catalog/tablets/apple", (err, route)->
 routes.getById 1, (err, route)->
    console.log route
 
+# Get by type
+routes.getByType "PROD_LIST", (err, routes)->
+   console.log routes
+
+# Get all
+routes.getAll (err, routes)->
+   console.log routes
+```
+
+##### Delete methods
+
+```coffee
+# Delete single route by id
+routes.delete 1, (err, routeId)->
+   console.log "Deleted route: #{routeId}"
+
+# Delete multiple routes by id
+routes.delete [1, 2, 3], (err, routeIds)->
+   console.log "Deleted routes: #{routeIds}"
+
+# Delete by type
+routes.deleteAllOfType "PROD_LIST", (err, routeIds)->
+   console.log "Deleted routes: #{routeIds}"
+
+# Delete all
+routes.deleteAll (err, routeIds)->
+   console.log "Deleted routes: #{routeIds}"
 ```
