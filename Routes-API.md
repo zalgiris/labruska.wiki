@@ -39,6 +39,6 @@ Why don't you just map all your static pages in the routes as well? It can say y
    "type"     : "PAGE",
    "route"    : "/about",
    "template" : "templates/about.jade",
-   "title"    : "About us"
+   "title"    : "About Us"
 }
 ```
