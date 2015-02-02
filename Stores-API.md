@@ -1,4 +1,4 @@
-### Domains 
+### Store Domains 
 
 Each store is identified by one primary domain and multiple optional ones. Store settings such as addresses, payment/shipping is stored in the `settings` field.
 
