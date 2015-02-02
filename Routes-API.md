@@ -5,16 +5,14 @@ Routing table can store 3 types of routes: PROD (linked to product id), PROD_LIS
 
 ![Routes table](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/routes.png)
 
-##### Sample data:
+#### Routes for product categories
 
+This is a universal way to map your categories, brands or any other filters to the URL. 
+
+```json
+{
+   "type"   : "PROD_LIST",
+   "route"  : "/tablets/apple",
+   "filter" : {"brand": "apple", "category" : "tablets"}
+}
 ```
-id | type      | route           | product_id | filter           | template       
----|-----------|-----------------|------------|------------------|----------------
-1  | PROD      | /phones/iphone6 | 113        |                  | 
-2  | PROD      | /tablets/ipad2  | 115        |                  | 
-3  | PROD_LIST | /apple          |            | {brand: "apple"} | 
-4  | PAGE      | /about          |            |                  | tpl/about.jade
-```
-
-
-### Routes for product categories
