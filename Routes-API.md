@@ -49,7 +49,7 @@ Why don't you map all your static pages in the routes as well? It'll allow you t
 api = require 'labruska'
 routes = api.routes
 
-# Save or update route.
+# Save or update route. If id is not passed - new route is created.
 route =
    type: "PROD"
    route: "/catalog/tablets/apple/ipad-mini-16gb-wifi",
@@ -58,5 +58,13 @@ route =
    
 routes.save route, (err, savedRoute)->
    console.log savedRoute
+
+# Get by URL
+routes.getByURL "/catalog/tablets/apple", (err, route)->
+   console.log route
+
+# Get by Id
+routes.getById 1, (err, route)->
+   console.log route
 
 ```
