@@ -104,6 +104,6 @@ routes.deleteAll (err, routeIds)->
 ```
 
 ### Sample routing process
-Schema below shows a general process or e-store routing. As a step 1 server asks Labruska API to detect the route and based on the result pulls appropriate data and render page.
+Schema below shows a general process or e-store routing. As a step 1 server asks Labruska API to detect the route and based on the result pulls appropriate data and renders page.
 
 ![Routing](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/labruska-routes.png)
