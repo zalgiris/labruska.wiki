@@ -32,7 +32,7 @@ To make your product URLs SEO friendly create a route for each product like that
 
 #### Routes for static pages
 
-Why don't you map all your static pages in the routes as well? It can say your server which template to render.
+Why don't you map all your static pages in the routes as well? It'll allow you to add static pages without server restarting.
 
 ```json
 {
