@@ -102,3 +102,6 @@ routes.deleteAllOfType "PROD_LIST", (err, routeIds)->
 routes.deleteAll (err, routeIds)->
    console.log "Deleted routes: #{routeIds}"
 ```
+
+### Sample routing process
+![Routing](https://dl.dropboxusercontent.com/u/4763833/labruska/wiki/labruska-routes.png)
