@@ -1,6 +1,8 @@
 ### Carts in session and in the database
 
-If user is not authenticated yet, cart is identified by session_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
+If user is **not authenticated yet**, cart is identified by session_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
+
+If user is **authenticated**, cart is identified by customer_id and can be accessed from any computer. 
 
 ### Methods
 ##### Get methods
