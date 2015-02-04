@@ -1,4 +1,4 @@
-### Carts in session and in the database
+### Carts for authenticated and non-authenticated users
 
 If user is **not authenticated yet**, cart is identified by session_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
 
