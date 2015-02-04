@@ -1,9 +1,18 @@
-### Cart methods
+### Carts in session and in the database
+
+If user is not authenticated yet, cart is identified by session_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
+
+### Get methods
 
 ```coffee
 api = require 'labruska'
 cart = api.cart
 
+cart.add {product_id: 1, qty: 1}, (err, allCart)->
+  console.log allCart
+```
+
+```coffee
 cart.add {product_id: 1, qty: 1}, (err, allCart)->
   console.log allCart
 ```
