@@ -2,7 +2,8 @@
 
 If user is not authenticated yet, cart is identified by session_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
 
-### Get methods
+### Methods
+##### Get methods
 
 ```coffee
 api = require 'labruska'
