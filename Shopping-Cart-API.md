@@ -31,7 +31,7 @@ cart.getSummary cart_id, (err, cartSummary)->
 cart.getAll cart_id, (err, cartContents)->
   console.log cartContents
 
-# Output
+# Output:
 {
    "size": 1,
    "totalCost": 15,
