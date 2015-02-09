@@ -1,26 +1,62 @@
 ### Cart and authentication
 
-Shopping cart is identified by **cart_id**. This is free-form string identifier. Generate this ID somehow in your application and bind it to user's session. For non-authenticated users save _cart_id_ in session container. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
+Shopping cart is identified by **cart_id**. This is free-form string identifier. Generate this ID somehow in your application and bind it to user's session. For non-authenticated users save cart_id in session container. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
 
 For authenticated users store cart_id in customer table.
 
 ### Methods
-##### Get methods
+##### Get cart summary
 
+This could be used at the top of the screen to show a cart label (e.g. CART: 2 items ($75))
 ```coffee
 api = require 'labruska'
 cart = api.cart
 
-SESSION_ID = 'h34i2b4h3423'
+cart_id = 'e2554fe0-b033-11e4-ab27-0800200c9a66'
 
-cart.getSummary SESSION_ID, (err, cartSummary)->
+cart.getSummary cart_id, (err, cartSummary)->
   console.log cartSummary
 ```
 OUTPUT:
 ```json
 {
-   size: 2,
-   totalCost: 1200
+   "size": 2,
+   "totalCost": 75
+}
+```
+
+##### Get cart full info
+
+```coffee
+cart.getAll cart_id, (err, cartContents)->
+  console.log cartContents
+```
+OUTPUT:
+```json
+{
+   "size": 1,
+   "totalCost": 15,
+   "products": [
+       {
+         "id": 10,
+         "store_id": 1,
+         "sku": "apl-ipd3-16",
+         "name": "Apple iPad Air 2 16GB 3G",
+         "attrs": {
+            "category": "Tablets",
+            "brand": "Apple",
+            "3g" : true,
+            "color": "Silver",
+            "resolution": "2048x1536",
+            "os": "iOS 8"
+         },
+         "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}],
+         "price": 800,
+         "price_a": 850,
+         "base_price": 790,
+         "cur": "USD"
+      }
+   ]
 }
 ```
 
