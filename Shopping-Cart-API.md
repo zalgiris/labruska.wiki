@@ -7,7 +7,8 @@ For authenticated users store cart_id in customer table.
 ### Methods
 ##### Get cart summary
 
-This could be used for rendering cart label at the top of the screen (e.g. CART: 2 items ($75))
+This could be used for rendering cart label at the top of the screen
+(e.g.&nbsp;CART:&nbsp;2&nbsp;items&nbsp;($75))
 ```coffee
 api = require 'labruska'
 cart = api.cart
