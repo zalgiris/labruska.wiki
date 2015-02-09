@@ -7,7 +7,7 @@ For authenticated users store cart_id in customer table.
 ### Methods
 ##### Get cart summary
 
-This could be used at the top of the screen to show a cart label (e.g. CART: 2 items ($75))
+This could be used for rendering cart label at the top of the screen (e.g. CART: 2 items ($75))
 ```coffee
 api = require 'labruska'
 cart = api.cart
@@ -36,25 +36,28 @@ OUTPUT:
 {
    "size": 1,
    "totalCost": 15,
-   "products": [
-       {
-         "id": 10,
-         "store_id": 1,
-         "sku": "apl-ipd3-16",
-         "name": "Apple iPad Air 2 16GB 3G",
-         "attrs": {
-            "category": "Tablets",
-            "brand": "Apple",
-            "3g" : true,
-            "color": "Silver",
-            "resolution": "2048x1536",
-            "os": "iOS 8"
-         },
-         "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}],
-         "price": 800,
-         "price_a": 850,
-         "base_price": 790,
-         "cur": "USD"
+   "items": [
+     {
+        "qty": 1,
+        "product": {
+           "id": 10,
+           "store_id": 1,
+           "sku": "apl-ipd3-16",
+           "name": "Apple iPad Air 2 16GB 3G",
+           "attrs": {
+              "category": "Tablets",
+              "brand": "Apple",
+              "3g" : true,
+              "color": "Silver",
+              "resolution": "2048x1536",
+              "os": "iOS 8"
+           },
+           "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}],
+           "price": 800,
+           "price_a": 850,
+           "base_price": 790,
+           "cur": "USD"
+         }
       }
    ]
 }
