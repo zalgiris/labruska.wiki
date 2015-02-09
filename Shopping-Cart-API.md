@@ -37,6 +37,7 @@ cart.getAll cart_id, (err, cartContents)->
    "totalCost": 15,
    "items": [
      {
+        "id": 1
         "qty": 1,
         "product": {
            "id": 10,
@@ -62,7 +63,19 @@ cart.getAll cart_id, (err, cartContents)->
 }
 ```
 
+##### Add / update / remove items
+
 ```coffee
-cart.add {product_id: 1, qty: 1}, (err, allCart)->
-  console.log allCart
+# If adding first time - cart will be created with cart_id identifier
+cart.add {cart_id: cart_id, product_id: 293, qty: 2}, (err, cartContents)->
+  console.log cartContents
+
+cart.update {cart_id: cart_id, item_id: 1, qty: 3}, (err, cartContents)->
+  console.log cartContents
+
+cart.remove {cart_id: cart_id, item_id: 1}, (err, cartContents)->
+  console.log cartContents
+
+cart.empty {cart_id: cart_id, item_id: 1}, (err)->
+  console.log "All items removed"
 ```
