@@ -1,6 +1,6 @@
 ### Cart and authentication
 
-Shopping cart is identified by **cart_id**. This is free-form string identifier. Generate this ID somehow in your application and bind it to user's session. For non-authenticated users you can use Session ID as a cart_id. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
+Shopping cart is identified by **cart_id**. This is free-form string identifier. Generate this ID somehow in your application and bind it to user's session. For non-authenticated users save _cart_id_ in session container. Use any session mechanism, for example [expressjs session](https://github.com/expressjs/session).
 
 For authenticated users store cart_id in customer table.
 
