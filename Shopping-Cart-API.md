@@ -17,9 +17,8 @@ cart_id = 'e2554fe0-b033-11e4-ab27-0800200c9a66'
 
 cart.getSummary cart_id, (err, cartSummary)->
   console.log cartSummary
-```
-OUTPUT:
-```json
+
+# Output:
 {
    "size": 2,
    "totalCost": 75
@@ -31,9 +30,8 @@ OUTPUT:
 ```coffee
 cart.getAll cart_id, (err, cartContents)->
   console.log cartContents
-```
-OUTPUT:
-```json
+
+# Output
 {
    "size": 1,
    "totalCost": 15,
