@@ -1,5 +1,5 @@
 **[Overview](https://github.com/zalgiris/labruska/wiki)**<br />
-**[Installation](https://github.com/zalgiris/labruska/wiki/Installation)**<br />
+**[Installation](https://github.com/zalgiris/labruska/wiki/Installation)**
 
 ##### API
 
@@ -11,4 +11,4 @@
 **[Routes API](https://github.com/zalgiris/labruska/wiki/Routes-API)**
 
 ##### Testing
-**[Unit tests]()**
+**[Unit tests](https://github.com/zalgiris/labruska/wiki/Unit-tests)**
