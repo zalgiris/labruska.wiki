@@ -8,7 +8,7 @@
 **[Product Images API](https://github.com/zalgiris/labruska/wiki/Product-Images-API)**<br />
 **[Cart API](https://github.com/zalgiris/labruska/wiki/Shopping-Cart-API)**<br />
 **[Orders API](https://github.com/zalgiris/labruska/wiki/Orders-API)**<br /><br />
-**[Routes API](https://github.com/zalgiris/labruska/wiki/Routes-API)**
+**[Routes API](https://github.com/zalgiris/labruska/wiki/Routes-API)**<br />
 **[Loolups API](https://github.com/zalgiris/labruska/wiki/Lookup-API)**
 
 ##### Testing
