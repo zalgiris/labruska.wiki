@@ -52,7 +52,7 @@ orders.createFromCart opts, (err, order)->
            "base_price": 790,
            "cur": "USD"
          }
-      }
+   },
    "status": "CREATED",
    "total_price" : 800,
    "total_price_a": "850",
