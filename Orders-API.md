@@ -31,7 +31,7 @@ orders.createFromCart opts, (err, order)->
   "id": 120,
   "store_id": 1,
   "code": "MYSTORE-120",
-  "items": {
+  "items": [{
         "id": 1
         "qty": 1,
         "product": {
@@ -52,7 +52,7 @@ orders.createFromCart opts, (err, order)->
            "base_price": 790,
            "cur": "USD"
          }
-   },
+   }],
    "status": "CREATED",
    "total_price" : 800,
    "total_price_a": "850",
@@ -60,5 +60,22 @@ orders.createFromCart opts, (err, order)->
    "shipping_info": {"type": "self delivery", "cost": 0}
    "customer_info": {"email": "some@mail.com", "name": "John Doe"}
 }
+```
 
+### Manual order creation
+
+```coffee
+opts = 
+   store_id: 1
+   code: 'MYSTORE-{ID}'
+   items: [
+     { qty: 1, product_id: 10 },
+     { qty: 3, product_id: 23 }
+   ]
+   payment_info: {type: 'cod'}
+   shipping_info: {type: 'self delivery', cost: 0}
+   customer_info: {email: 'some@mail.com', name: 'John Doe'}
+
+orders.create opts, (err, order)->
+   console.log order
 ```
