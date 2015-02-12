@@ -79,3 +79,5 @@ opts =
 orders.create opts, (err, order)->
    console.log order
 ```
+
+### Updating order
