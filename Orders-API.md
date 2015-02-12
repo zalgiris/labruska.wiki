@@ -20,10 +20,45 @@ opts =
    store_id: 1
    code: 'MYSTORE-{ID}'
    payment_info: {type: 'cod'}
-   shipping_info: {type: 'self delivery'}
+   shipping_info: {type: 'self delivery', cost: 0}
    customer_info: {email: 'some@mail.com', name: 'John Doe'}
 
 orders.createFromCart opts, (err, order)->
    console.log order
+
+# Output:
+{
+  "id": 120,
+  "store_id": 1,
+  "code": "MYSTORE-120",
+  "items": {
+        "id": 1
+        "qty": 1,
+        "product": {
+           "id": 10,
+           "sku": "apl-ipd3-16",
+           "name": "Apple iPad Air 2 16GB 3G",
+           "attrs": {
+              "category": "Tablets",
+              "brand": "Apple",
+              "3g" : true,
+              "color": "Silver",
+              "resolution": "2048x1536",
+              "os": "iOS 8"
+           },
+           "images": [{"src": "/e5/ipad.jpg", "w": 800, "h": 600}],
+           "price": 800,
+           "price_a": 850,
+           "base_price": 790,
+           "cur": "USD"
+         }
+      }
+   "status": "CREATED",
+   "total_price" : 800,
+   "total_price_a": "850",
+   "payment_info": {"type": "cod"}
+   "shipping_info": {"type": "self delivery", "cost": 0}
+   "customer_info": {"email": "some@mail.com", name: "John Doe"}
+}
 
 ```
