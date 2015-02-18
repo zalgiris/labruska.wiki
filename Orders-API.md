@@ -81,3 +81,11 @@ orders.create opts, (err, order)->
 ```
 
 ### Updating order
+##### Updating item quantity
+```coffee
+opts = 
+   order_id: 10
+   items: [ { id: 1, qty: 5 } ]
+orders.update opts, (err, order)->
+   console.log order
+```
