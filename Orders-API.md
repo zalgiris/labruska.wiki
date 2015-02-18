@@ -103,10 +103,7 @@ orders.update opts, (err, order)->
 ```coffee
 opts = 
    order_id: 10
-   items: [
-     { qty: 1, product_id: 11 }
-   ]
-
+   items: [ { qty: 1, product_id: 11 } ]
 orders.addItems opts, (err, order)->
    console.log order
 ```
@@ -116,7 +113,6 @@ orders.addItems opts, (err, order)->
 opts = 
    order_id: 10
    items: [ { id: 1 }, { id: 2 } ]
-
 orders.removeItems opts, (err, order)->
    console.log order
 ```
