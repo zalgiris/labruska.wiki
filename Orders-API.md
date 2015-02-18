@@ -126,7 +126,7 @@ orders.update opts, (err, order)->
    console.log order
 ```
 
-##### Removing order
+### Removing order
 ```coffee
 orders.remove ORDER_ID, (err)->
    console.log "Order removed"
