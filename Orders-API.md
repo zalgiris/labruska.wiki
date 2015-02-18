@@ -116,3 +116,18 @@ opts =
 orders.removeItems opts, (err, order)->
    console.log order
 ```
+
+##### Changing order status
+```coffee
+opts = 
+   order_id: 10
+   status: "Cancelled"
+orders.update opts, (err, order)->
+   console.log order
+```
+
+##### Removing order
+```coffee
+orders.remove ORDER_ID, (err)->
+   console.log "Order removed"
+```
