@@ -110,3 +110,13 @@ opts =
 orders.addItems opts, (err, order)->
    console.log order
 ```
+
+##### Removing items from order
+```coffee
+opts = 
+   order_id: 10
+   items: [ { id: 1 }, { id: 2 } ]
+
+orders.removeItems opts, (err, order)->
+   console.log order
+```
