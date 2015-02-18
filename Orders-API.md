@@ -89,3 +89,24 @@ opts =
 orders.update opts, (err, order)->
    console.log order
 ```
+
+##### Updating product price for item
+```coffee
+opts = 
+   order_id: 10
+   items: [ { id: 1, product: {price: 300} } ]
+orders.update opts, (err, order)->
+   console.log order
+```
+
+##### Adding items to order
+```coffee
+opts = 
+   order_id: 10
+   items: [
+     { qty: 1, product_id: 11 }
+   ]
+
+orders.addItems opts, (err, order)->
+   console.log order
+```
