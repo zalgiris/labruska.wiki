@@ -58,6 +58,8 @@ See full API:
 
 - [Stores API](https://github.com/onikonychev/labruska/wiki/Stores-API)
 - [Products API](https://github.com/onikonychev/labruska/wiki/Products-API)
+- [Product Images API](https://github.com/zalgiris/labruska/wiki/Product-Images-API)
+- [Cart API](https://github.com/zalgiris/labruska/wiki/Shopping-Cart-API)
 - [Orders API](https://github.com/onikonychev/labruska/wiki/Orders-API)
 - [Routes API](https://github.com/onikonychev/labruska/wiki/Routes-API)
-
+- [Lookups API](https://github.com/zalgiris/labruska/wiki/Shopping-Cart-API)
