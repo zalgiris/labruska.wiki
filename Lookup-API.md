@@ -19,10 +19,14 @@ lookups.getById 15, (err, lookup)->
 ##### Save and update methods
 
 ```coffee
-lookups.save {store_id: 1, name: "categories", data: ["phones", "tablets"]}, (err, lookup)->
+lookups.save {store_id: 1,
+              name: "categories",
+              data: ["phones", "tablets"]}, (err, lookup)->
    console.log lookup
 
-lookups.save {id: 15, name: "categories", data: ["phones", "tablets", "laptops"]}, (err, lookup)->
+lookups.save {id: 15,
+              name: "categories",
+              data: ["phones", "tablets", "laptops"]}, (err, lookup)->
    console.log lookup
 ```
 
