@@ -13,3 +13,6 @@
 
 ##### Testing
 **[Unit tests](https://github.com/zalgiris/labruska/wiki/Unit-tests)**
+
+##### Plugins
+[Create your plugin](https://github.com/zalgiris/labruska/wiki/Create-your-plugin)
