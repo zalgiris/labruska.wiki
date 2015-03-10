@@ -13,7 +13,7 @@ This is a universal way to map your categories, brands or any other filters to t
 {
    "type"   : "PROD_LIST",
    "route"  : "/catalog/tablets/apple",
-   "filter" : {"brand": "apple", "category" : "tablets"},
+   "filter" : {"attrs": {"brand": "apple", "category" : "tablets"}},
    "title"  : "Apple tablets"
 }
 ```
