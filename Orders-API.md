@@ -56,8 +56,8 @@ orders.createFromCart opts, (err, order)->
    "status": "CREATED",
    "total_price" : 800,
    "total_price_a": "850",
-   "payment_info": {"type": "cod"}
-   "shipping_info": {"type": "self delivery", "cost": 0}
+   "payment_info": {"type": "cod"},
+   "shipping_info": {"type": "self delivery", "cost": 0},
    "customer_info": {"email": "some@mail.com", "name": "John Doe"}
 }
 ```
